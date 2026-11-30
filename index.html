@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090d1b">
+<title>MathSpace — Media Pembelajaran Matematika</title>
+<style>
+:root{--bg:#090d1b;--panel:#111a2d;--panel2:#17233b;--text:#eef3ff;--muted:#a6b3cc;--blue:#69a7ff;--purple:#a78bfa;--cyan:#5eead4;--line:#293957;--good:#42d392;--bad:#ff7185}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 80% 0%,#18254b 0,transparent 35%),var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;line-height:1.6}
+button,input{font:inherit}button{cursor:pointer}.wrap{max-width:1120px;margin:auto;padding:22px}.top{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 0 24px}.brand{display:flex;align-items:center;gap:11px;font-weight:800;font-size:1.1rem;letter-spacing:.3px}.logo{width:42px;height:42px;border-radius:14px;background:linear-gradient(135deg,var(--blue),var(--purple));display:grid;place-items:center;color:#07101f;font-size:22px;font-weight:900}.tag{color:var(--cyan);font-size:.78rem;border:1px solid #285a60;border-radius:99px;padding:5px 10px}
+.hero{padding:34px;border:1px solid var(--line);border-radius:26px;background:linear-gradient(120deg,rgba(40,76,135,.42),rgba(89,62,142,.22)),var(--panel);position:relative;overflow:hidden}.hero:after{content:"ƒ(x)";position:absolute;right:6%;top:4%;font-size:clamp(4rem,13vw,9rem);font-weight:900;color:#ffffff0b;pointer-events:none}.eyebrow{color:var(--cyan);font-size:.78rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase}.hero h1{font-size:clamp(2rem,5vw,3.5rem);line-height:1.12;margin:10px 0}.hero p{color:var(--muted);max-width:650px;margin:0 0 22px}.btn{border:0;border-radius:12px;padding:11px 17px;background:linear-gradient(100deg,var(--blue),var(--purple));color:#07101f;font-weight:800}.btn.secondary{background:#22324f;color:var(--text);border:1px solid var(--line)}.btn.small{padding:8px 12px;font-size:.88rem}.nav{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0}.nav button{border:1px solid var(--line);background:var(--panel);color:var(--muted);padding:9px 14px;border-radius:12px}.nav button.active,.nav button:hover{background:#243b61;color:white;border-color:#5078b6}
+.section{display:none}.section.active{display:block}.section-head{margin:28px 0 16px}.section-head h2{margin:0;font-size:1.65rem}.section-head p{margin:4px 0;color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{background:linear-gradient(145deg,var(--panel),#10182a);border:1px solid var(--line);border-radius:18px;padding:19px}.card h3{margin:7px 0}.card p{color:var(--muted);margin:5px 0 14px;font-size:.94rem}.icon{font-size:1.7rem}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}.stat{background:#0d1527;border:1px solid var(--line);border-radius:15px;padding:13px}.stat strong{display:block;font-size:1.35rem}.stat span{color:var(--muted);font-size:.8rem}.lesson{display:grid;grid-template-columns:230px 1fr;gap:16px}.side{align-self:start;position:sticky;top:12px}.side button{display:block;width:100%;text-align:left;margin:6px 0;background:var(--panel);border:1px solid var(--line);color:var(--muted);padding:10px 12px;border-radius:10px}.side button.active{color:white;border-color:var(--blue);background:#1b2c49}.content{min-width:0}.content h3{margin-top:0}.formula{padding:15px 18px;border:1px solid #3b5480;background:#142541;border-radius:14px;margin:12px 0;color:#dce9ff;font-size:1.08rem;overflow-wrap:anywhere}.note{border-left:3px solid var(--cyan);background:#10242b;padding:12px 15px;border-radius:0 12px 12px 0;color:#d4f8f0;margin:14px 0}.muted{color:var(--muted)}.q{padding:18px;margin:12px 0;background:var(--panel);border:1px solid var(--line);border-radius:15px}.options{display:grid;gap:8px;margin-top:12px}.opt{background:#17243b;color:var(--text);border:1px solid #304260;border-radius:10px;padding:10px 12px;text-align:left}.opt:hover{border-color:var(--blue)}.opt.selected{border-color:var(--blue);background:#233c63}.opt.correct{border-color:var(--good);background:#123528}.opt.wrong{border-color:var(--bad);background:#3b1d2a}.feedback{margin-top:10px;color:var(--muted);font-size:.92rem}.bar{height:8px;background:#25324a;border-radius:20px;overflow:hidden;margin:12px 0}.bar span{display:block;height:100%;background:linear-gradient(90deg,var(--blue),var(--purple));width:0}.field{background:#0b1425;border:1px solid var(--line);border-radius:10px;color:var(--text);padding:10px;width:100%;max-width:360px}.footer{border-top:1px solid var(--line);margin-top:38px;padding:20px 0;color:var(--muted);font-size:.85rem}.pill{display:inline-block;color:var(--cyan);background:#123039;padding:3px 9px;border-radius:99px;font-size:.76rem;font-weight:700}.hide{display:none!important}
+@media(max-width:760px){.wrap{padding:15px}.hero{padding:24px}.grid{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr 1fr}.lesson{grid-template-columns:1fr}.side{position:static;display:flex;overflow:auto;gap:6px}.side button{white-space:nowrap;width:auto}.top{align-items:flex-start}.tag{font-size:.68rem}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top"><div class="brand"><div class="logo">∑</div><div>MathSpace <span class="muted" style="font-weight:500">/ Learn & Explore</span></div></div><span class="tag">MEDIA PEMBELAJARAN MATEMATIKA</span></header>
+<main>
+<section class="hero">
+ <div class="eyebrow">Belajar matematika jadi lebih interaktif</div>
+ <h1>Pahami konsep.<br><span style="color:var(--blue)">Taklukkan soal.</span></h1>
+ <p>Jelajahi fungsi komposisi, fungsi invers, barisan, dan deret melalui ringkasan materi, contoh penyelesaian, latihan interaktif, serta mini game.</p>
+ <button class="btn" onclick="showTab('materi')">Mulai belajar <span aria-hidden="true">→</span></button>
+ <div class="stats"><div class="stat"><strong>4</strong><span>Topik utama</span></div><div class="stat"><strong>12+</strong><span>Latihan interaktif</span></div><div class="stat"><strong>2</strong><span>Mini game</span></div></div>
+</section>
+<nav class="nav" aria-label="Navigasi utama">
+ <button class="active" data-tab="beranda" onclick="showTab('beranda')">⌂ Beranda</button>
+ <button data-tab="materi" onclick="showTab('materi')">▤ Materi</button>
+ <button data-tab="latihan" onclick="showTab('latihan')">✎ Latihan</button>
+ <button data-tab="game" onclick="showTab('game')">◇ Mini Game</button>
+</nav>
+<section id="beranda" class="section active">
+ <div class="section-head"><h2>Jalur pembelajaran</h2><p>Pilih topik yang ingin kamu pelajari terlebih dahulu.</p></div>
+ <div class="grid">
+  <article class="card"><div class="icon">🔁</div><span class="pill">TOPIK 01</span><h3>Fungsi Komposisi</h3><p>Memahami penggabungan dua fungsi dan urutan pengerjaannya.</p><button class="btn secondary small" onclick="openLesson('komposisi')">Pelajari →</button></article>
+  <article class="card"><div class="icon">↩️</div><span class="pill">TOPIK 02</span><h3>Fungsi Invers</h3><p>Mengenal fungsi kebalikan, syarat, dan cara menentukan invers.</p><button class="btn secondary small" onclick="openLesson('invers')">Pelajari →</button></article>
+  <article class="card"><div class="icon">🔢</div><span class="pill">TOPIK 03</span><h3>Barisan</h3><p>Mengamati pola bilangan aritmetika dan geometri.</p><button class="btn secondary small" onclick="openLesson('barisan')">Pelajari →</button></article>
+  <article class="card"><div class="icon">➕</div><span class="pill">TOPIK 04</span><h3>Deret</h3><p>Menghitung jumlah suku pada deret aritmetika dan geometri.</p><button class="btn secondary small" onclick="openLesson('deret')">Pelajari →</button></article>
+  <article class="card"><div class="icon">🧠</div><span class="pill">LATIHAN</span><h3>Uji pemahaman</h3><p>Kerjakan soal pilihan ganda dan lihat pembahasannya.</p><button class="btn secondary small" onclick="showTab('latihan')">Mulai latihan →</button></article>
+  <article class="card"><div class="icon">🎮</div><span class="pill">PERMAINAN</span><h3>Tantangan cepat</h3><p>Asah ketelitian melalui tantangan pola dan operasi fungsi.</p><button class="btn secondary small" onclick="showTab('game')">Main sekarang →</button></article>
+ </div>
+</section>
+<section id="materi" class="section">
+ <div class="section-head"><h2>Materi pembelajaran</h2><p>Pelajari definisi, rumus penting, dan contoh soal langkah demi langkah.</p></div>
+ <div class="lesson">
+  <aside class="side" id="lessonNav">
+   <button class="active" data-lesson="komposisi" onclick="openLesson('komposisi')">01 · Fungsi Komposisi</button>
+   <button data-lesson="invers" onclick="openLesson('invers')">02 · Fungsi Invers</button>
+   <button data-lesson="barisan" onclick="openLesson('barisan')">03 · Barisan</button>
+   <button data-lesson="deret" onclick="openLesson('deret')">04 · Deret</button>
+  </aside>
+  <article class="card content" id="lessonContent"></article>
+ </div>
+</section>
+<section id="latihan" class="section">
+ <div class="section-head"><h2>Latihan interaktif</h2><p>Pilih satu jawaban. Pembahasan akan muncul setelah kamu menjawab.</p></div>
+ <div class="card"><div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap"><span class="pill">KUIS MATEMATIKA</span><strong id="scoreLabel">Skor: 0 / 0</strong></div><div class="bar"><span id="quizProgress"></span></div><div id="quizArea"></div><button class="btn secondary small" onclick="resetQuiz()">Ulangi latihan</button></div>
+</section>
+<section id="game" class="section">
+ <div class="section-head"><h2>Mini game matematika</h2><p>Belajar sambil bermain. Coba pecahkan tantangan berikut!</p></div>
+ <div class="grid">
+  <article class="card"><div class="icon">⚡</div><h3>Tebak suku berikutnya</h3><p>Tentukan angka yang tepat untuk melanjutkan pola bilangan.</p><div id="patternGame"><p class="formula" id="patternQuestion">3, 6, 9, 12, ...</p><input id="patternAnswer" class="field" type="number" placeholder="Jawabanmu"><p id="patternFeedback" class="feedback"></p><button class="btn small" onclick="checkPattern()">Periksa jawaban</button> <button class="btn secondary small" onclick="newPattern()">Soal baru</button></div></article>
+  <article class="card"><div class="icon">🧩</div><h3>Pasangan fungsi</h3><p>Jika f(x) = 2x + 3, berapakah nilai f(4)?</p><div class="options" id="matchOptions"><button class="opt" onclick="matchAnswer(this,8)">8</button><button class="opt" onclick="matchAnswer(this,11)">11</button><button class="opt" onclick="matchAnswer(this,14)">14</button><button class="opt" onclick="matchAnswer(this,7)">7</button></div><p id="matchFeedback" class="feedback"></p><button class="btn secondary small" onclick="resetMatch()">Ulangi game</button></article>
+ </div>
+</section>
+
+</main>
+<footer class="footer">MathSpace · Media Pembelajaran Matematika<br>Materi: Fungsi Komposisi, Fungsi Invers, Barisan, dan Deret. Dibuat untuk kegiatan pembelajaran.</footer>
+</div>
+<script>
+const lessons={
+komposisi:{title:"Fungsi Komposisi",sub:"Menggabungkan dua fungsi dengan memperhatikan urutan operasi.",html:`
+<h3>1. Pengertian</h3><p>Fungsi komposisi adalah penggabungan dua fungsi atau lebih sehingga menghasilkan fungsi baru. Jika hasil fungsi pertama menjadi masukan bagi fungsi kedua, proses tersebut disebut komposisi.</p>
+<div class="formula">(f ∘ g)(x) = f(g(x))<br>(g ∘ f)(x) = g(f(x))</div>
+<p>Keterangan: (f ∘ g)(x) dibaca “f komposisi g”, artinya kerjakan g terlebih dahulu, kemudian masukkan hasilnya ke f.</p>
+<h3>2. Contoh soal</h3><p>Diketahui f(x) = 2x + 1 dan g(x) = x − 3. Tentukan (f ∘ g)(x).</p>
+<div class="formula">f(g(x)) = 2(x − 3) + 1<br>= 2x − 6 + 1<br>= <b>2x − 5</b></div>
+<p>Jika ditanya nilai (f ∘ g)(4), maka 2(4) − 5 = <b>3</b>.</p>
+<div class="note"><b>Ingat:</b> urutan komposisi penting. Pada umumnya f(g(x)) tidak sama dengan g(f(x)).</div>
+<h3>3. Langkah mengerjakan</h3><ol><li>Tentukan fungsi yang berada di bagian dalam.</li><li>Substitusikan fungsi tersebut ke fungsi bagian luar.</li><li>Sederhanakan bentuk aljabarnya.</li><li>Jika diminta nilai fungsi, masukkan nilai x.</li></ol>`},
+invers:{title:"Fungsi Invers",sub:"Menentukan fungsi yang membalikkan proses suatu fungsi.",html:`
+<h3>1. Pengertian</h3><p>Fungsi invers adalah fungsi yang membalikkan hubungan dari fungsi asal. Jika fungsi f mengubah x menjadi y, inversnya mengubah y kembali menjadi x.</p>
+<div class="formula">Jika y = f(x), maka x = f⁻¹(y)<br>f(f⁻¹(x)) = x</div>
+<p>Suatu fungsi memiliki invers yang juga merupakan fungsi apabila fungsi tersebut satu-satu (setiap output berasal dari tepat satu input).</p>
+<h3>2. Cara menentukan invers</h3><ol><li>Misalkan f(x) = y.</li><li>Tukar posisi x dan y.</li><li>Selesaikan persamaan untuk mendapatkan y.</li><li>Ganti y dengan f⁻¹(x).</li></ol>
+<h3>3. Contoh soal</h3><p>Tentukan invers dari f(x) = 3x − 6.</p>
+<div class="formula">y = 3x − 6<br>x = 3y − 6<br>x + 6 = 3y<br>y = (x + 6)/3<br><b>f⁻¹(x) = (x + 6)/3</b></div>
+<div class="note"><b>Pengecekan:</b> f(f⁻¹(x)) = 3((x + 6)/3) − 6 = x.</div>`},
+barisan:{title:"Barisan Bilangan",sub:"Susunan bilangan yang mengikuti pola atau aturan tertentu.",html:`
+<h3>1. Pengertian</h3><p>Barisan adalah susunan bilangan yang memiliki aturan tertentu. Setiap bilangan dalam barisan disebut suku.</p>
+<h3>2. Barisan aritmetika</h3><p>Barisan aritmetika memiliki selisih tetap antara dua suku berurutan. Selisih tetap disebut beda (b).</p>
+<div class="formula">Uₙ = a + (n − 1)b</div><p>a = suku pertama, b = beda, n = nomor suku.</p>
+<p><b>Contoh:</b> 4, 7, 10, 13, ... memiliki a = 4 dan b = 3. Suku ke-6:</p><div class="formula">U₆ = 4 + (6 − 1)3 = 4 + 15 = <b>19</b></div>
+<h3>3. Barisan geometri</h3><p>Barisan geometri memiliki rasio tetap (r), yaitu perbandingan dua suku berurutan.</p><div class="formula">Uₙ = a × rⁿ⁻¹</div>
+<p><b>Contoh:</b> 2, 6, 18, 54, ... memiliki a = 2 dan r = 3. Suku ke-5:</p><div class="formula">U₅ = 2 × 3⁴ = <b>162</b></div>
+<div class="note">Bedakan: aritmetika menggunakan selisih tetap, sedangkan geometri menggunakan rasio tetap.</div>`},
+deret:{title:"Deret Bilangan",sub:"Penjumlahan suku-suku dalam suatu barisan.",html:`
+<h3>1. Pengertian</h3><p>Deret adalah hasil penjumlahan suku-suku dari suatu barisan. Contoh: barisan 2, 4, 6, 8 membentuk deret 2 + 4 + 6 + 8.</p>
+<h3>2. Deret aritmetika</h3><div class="formula">Sₙ = n/2 (a + Uₙ)<br>atau<br>Sₙ = n/2 [2a + (n − 1)b]</div>
+<p><b>Contoh:</b> Hitung jumlah 5 suku pertama dari 2 + 5 + 8 + 11 + ...</p><p>a = 2, b = 3, n = 5, U₅ = 14.</p><div class="formula">S₅ = 5/2 (2 + 14) = <b>40</b></div>
+<h3>3. Deret geometri</h3><div class="formula">Sₙ = a(rⁿ − 1)/(r − 1), untuk r ≠ 1<br>atau<br>Sₙ = a(1 − rⁿ)/(1 − r), untuk r ≠ 1</div>
+<p><b>Contoh:</b> Hitung jumlah 4 suku pertama dari 2 + 6 + 18 + 54.</p><p>a = 2, r = 3, n = 4.</p><div class="formula">S₄ = 2(3⁴ − 1)/(3 − 1)<br>= 2(80)/2 = <b>80</b></div>
+<div class="note">Deret aritmetika menjumlahkan barisan dengan beda tetap; deret geometri menjumlahkan barisan dengan rasio tetap.</div>`}
+};
+function showTab(id){document.querySelectorAll('.section').forEach(s=>s.classList.toggle('active',s.id===id));document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.tab===id));window.scrollTo({top:0,behavior:'smooth'});}
+function openLesson(id){showTab('materi');document.querySelectorAll('#lessonNav button').forEach(b=>b.classList.toggle('active',b.dataset.lesson===id));const d=lessons[id];document.getElementById('lessonContent').innerHTML=`<span class="pill">MATERI PEMBELAJARAN</span><h2>${d.title}</h2><p class="muted">${d.sub}</p>${d.html}`;}
+openLesson('komposisi');
+const questions=[
+{q:"Diketahui f(x) = 2x + 1 dan g(x) = x − 3. Bentuk (f ∘ g)(x) adalah ...",o:["2x − 5","2x + 5","2x − 2","x − 5"],a:0,e:"f(g(x)) = 2(x − 3) + 1 = 2x − 5."},
+{q:"Jika f(x) = 3x − 6, maka f⁻¹(x) adalah ...",o:["(x − 6)/3","(x + 6)/3","3x + 6","(x + 3)/6"],a:1,e:"Tukar x dan y: x = 3y − 6, sehingga y = (x + 6)/3."},
+{q:"Beda dari barisan 5, 9, 13, 17, ... adalah ...",o:["2","3","4","5"],a:2,e:"Beda adalah selisih suku berurutan: 9 − 5 = 4."},
+{q:"Suku ke-6 barisan aritmetika dengan a = 3 dan b = 2 adalah ...",o:["11","12","13","15"],a:2,e:"U₆ = 3 + (6 − 1)2 = 13."},
+{q:"Rasio barisan geometri 3, 6, 12, 24, ... adalah ...",o:["2","3","4","6"],a:0,e:"Rasio = 6 ÷ 3 = 2."},
+{q:"Jumlah 4 suku pertama deret 2 + 4 + 6 + 8 adalah ...",o:["18","20","22","24"],a:1,e:"S₄ = 2 + 4 + 6 + 8 = 20."},
+{q:"Jika f(x) = x + 4 dan g(x) = 2x, nilai (f ∘ g)(3) adalah ...",o:["7","9","10","12"],a:2,e:"g(3) = 6, lalu f(6) = 10."},
+{q:"Barisan 2, 6, 18, 54, ... merupakan barisan ...",o:["Aritmetika","Geometri","Bilangan ganjil","Bilangan prima"],a:1,e:"Setiap suku dikalikan 3, sehingga rasionya tetap."}
+];
+let answers={},current=0;
+function renderQuiz(){const area=document.getElementById('quizArea');let q=questions[current];document.getElementById('scoreLabel').textContent=`Skor: ${Object.keys(answers).filter(k=>answers[k]===questions[k].a).length} / ${questions.length}`;document.getElementById('quizProgress').style.width=(Object.keys(answers).length/questions.length*100)+'%';area.innerHTML=`<div class="muted">Soal ${current+1} dari ${questions.length}</div><h3>${q.q}</h3><div class="options">${q.o.map((v,i)=>`<button class="opt ${answers[current]===i?(i===q.a?'correct':'wrong'):''}" ${answers[current]!==undefined?'disabled':''} onclick="answer(${i})">${String.fromCharCode(65+i)}. ${v}</button>`).join('')}</div>${answers[current]!==undefined?`<p class="feedback">${answers[current]===q.a?'✓ Tepat!':'Belum tepat.'} ${q.e}</p>`:''}<div style="display:flex;justify-content:space-between;gap:8px;margin-top:16px"><button class="btn secondary small" onclick="move(-1)" ${current===0?'disabled':''}>← Sebelumnya</button><button class="btn small" onclick="move(1)">${current===questions.length-1?'Lihat hasil':'Berikutnya →'}</button></div>`;}
+function answer(i){if(answers[current]!==undefined)return;answers[current]=i;renderQuiz();}
+function move(d){if(d===1&&current===questions.length-1){let n=Object.keys(answers).length,s=Object.keys(answers).filter(k=>answers[k]===questions[k].a).length;document.getElementById('quizArea').innerHTML=`<h3>Latihan selesai!</h3><div class="formula">Nilai kamu: <b>${Math.round(s/questions.length*100)}</b> / 100<br>Jawaban benar: ${s} dari ${questions.length}</div><p class="muted">${s===questions.length?'Luar biasa! Semua jawaban benar.':s>=5?'Bagus! Pelajari kembali soal yang belum tepat.':'Tetap semangat. Baca materi dan coba lagi, ya!'}</p><button class="btn" onclick="resetQuiz()">Kerjakan ulang</button>`;return;}current=Math.max(0,Math.min(questions.length-1,current+d));renderQuiz();}
+function resetQuiz(){answers={};current=0;renderQuiz();}
+renderQuiz();
+let pattern={a:3,d:3,answer:18};
+function newPattern(){let a=Math.floor(Math.random()*8)+1,d=Math.floor(Math.random()*5)+2;pattern={a,d,answer:a+5*d};document.getElementById('patternQuestion').textContent=Array.from({length:5},(_,i)=>a+i*d).join(', ')+', ...';document.getElementById('patternAnswer').value='';document.getElementById('patternFeedback').textContent='';}
+function checkPattern(){let v=Number(document.getElementById('patternAnswer').value);document.getElementById('patternFeedback').textContent=v===pattern.answer?'✓ Benar! Suku berikutnya adalah '+pattern.answer+'.':'Belum tepat. Perhatikan selisih antarbilangan, lalu coba lagi.';}
+function matchAnswer(btn,v){document.querySelectorAll('#matchOptions .opt').forEach(b=>b.classList.remove('selected','correct','wrong'));btn.classList.add(v===11?'correct':'wrong');document.getElementById('matchFeedback').textContent=v===11?'✓ Benar! f(4) = 2(4) + 3 = 11.':'Belum tepat. Substitusikan x = 4 ke f(x) = 2x + 3.';}
+function resetMatch(){document.querySelectorAll('#matchOptions .opt').forEach(b=>b.classList.remove('selected','correct','wrong'));document.getElementById('matchFeedback').textContent='';}
+</script>
+</body>
+</html>
